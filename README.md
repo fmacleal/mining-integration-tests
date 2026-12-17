@@ -4,7 +4,7 @@
 
 1. bitcoind
 2. rsk node
-3. `node` and `npm`
+3. Node.js 22.20.0 or later, with `npm`. `node-libcurl` downloads a prebuilt binary; if the download fails, it builds from source and needs a C++ toolchain, Python 3 and the libcurl development package (`libcurl4-openssl-dev` on Ubuntu)
 
 ### Running the tests
 
