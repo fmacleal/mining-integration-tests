@@ -15,7 +15,6 @@
     "keccak": "^3.0.2",
     "mocha": "^7.1.2",
     "mocha-junit-reporter": "^1.17.0",
-    "node-libcurl": "^2.1.0",
     "randomhex": "^0.1.5",
     "rlp": "^2.1.0"
   }
